@@ -1,0 +1,50 @@
+/* Import custom font if you’re using Poppins in theme.js */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* Global reset improvements */
+:root {
+  font-family: "Poppins", "Roboto", "Helvetica", "Arial", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+
+  /* Optional: set scroll behavior for smoother feel */
+  scroll-behavior: smooth;
+}
+
+/* Remove default body centering from Vite starter */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #fafafa;
+  color: #212121;
+}
+
+/* Anchor styling consistent with theme palette */
+a {
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Buttons will mostly be handled by MUI,
+   but keep a minimal reset for non-MUI buttons */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+/* Optional utility class for layouts */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
